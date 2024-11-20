@@ -11,3 +11,10 @@
 1. Clone the repository:
    ```bash
    git clone https://github.com/microsoft/vscode.git
+2.Navigate to the project directory:
+cd vscode
+3.Install dependencies:
+npm install
+4.Start the development server
+npm start
+
